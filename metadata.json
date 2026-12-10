@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Termostat & AC",
+  "description": "Aplikasi simulasi interaktif 2D dan 3D tentang cara kerja termostat dengan histeresis dan pengendalian suhu ruangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
